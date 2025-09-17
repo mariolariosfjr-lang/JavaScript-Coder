@@ -7,3 +7,19 @@ const msg = "Hello";
 console.log(msg);
 ```
 You can code javascript but no hacks and no obfsucating and malicious code
+# Converted C++ To JavaScript
+``` cpp
+void setup() {
+// Code
+}
+void loop() {
+// Code
+}
+```
+``` javascript
+function setup() {
+// Code
+}
+function loop() {
+// Code
+}
